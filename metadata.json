@@ -1,0 +1,69 @@
+{
+  "siteId": "light-dinner-design",
+  "generatedAt": "2026-06-05T17:23:50.404494",
+  "categories": [
+    "beginner-light-dinner-design",
+    "advanced-light-dinner-design",
+    "tips-light-dinner-design",
+    "history-light-dinner-design",
+    "trending-light-dinner-design",
+    "tutorials-light-dinner-design"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-light-dinner-design",
+      "category_name": "Beginner Light Dinner Design"
+    },
+    {
+      "category_slug": "advanced-light-dinner-design",
+      "category_name": "Advanced Light Dinner Design"
+    },
+    {
+      "category_slug": "tips-light-dinner-design",
+      "category_name": "Light Dinner Design Tips"
+    },
+    {
+      "category_slug": "history-light-dinner-design",
+      "category_name": "Light Dinner Design History"
+    },
+    {
+      "category_slug": "trending-light-dinner-design",
+      "category_name": "Trending Light Dinner Design"
+    },
+    {
+      "category_slug": "tutorials-light-dinner-design",
+      "category_name": "Light Dinner Design Tutorials"
+    }
+  ],
+  "articleCount": 108,
+  "design": {
+    "site_id": "light-dinner-design",
+    "color_scheme": {
+      "name": "Modern Slate",
+      "primary": "#0f172a",
+      "secondary": "#334155",
+      "accent": "#38bdf8",
+      "background": "#f1f5f9",
+      "text": "#1e293b",
+      "light": "#e2e8f0"
+    },
+    "font": {
+      "name": "Roboto",
+      "family": "'Roboto', sans-serif",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');"
+    },
+    "layout": "magazine",
+    "border_radius": "24px",
+    "box_shadow": "0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06)",
+    "article_card_style": "card",
+    "header_style": "classic",
+    "footer_style": "detailed",
+    "modules": [
+      "newsletter-signup",
+      "social-links",
+      "popular-tags"
+    ],
+    "site_title": "Light Dinner Design Central",
+    "articles_per_row": 4
+  }
+}

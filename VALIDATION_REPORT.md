@@ -1,0 +1,136 @@
+# Validation Report - light-dinner-design
+
+Generated: 2026-06-05T17:23:50.404232
+
+## Passed
+
+- ✓ Required file exists: privacy.html
+- ✓ Required file exists: cookie-policy.html
+- ✓ Required file exists: terms.html
+- ✓ Required file exists: ad-policy.html
+- ✓ Required file exists: contact.html
+- ✓ Required file exists: about.html
+- ✓ Required file exists: dmca.html
+- ✓ Required file exists: accessibility.html
+- ✓ Suggested file exists: data-request.html
+- ✓ Suggested file exists: do-not-sell.html
+- ✓ Suggested file exists: third-party-disclosure.html
+- ✓ Suggested file exists: disclaimer.html
+- ✓ Suggested file exists: external-link-policy.html
+- ✓ Suggested file exists: content-policy.html
+- ✓ Suggested file exists: security-policy.html
+- ✓ Suggested file exists: children-privacy.html
+- ✓ Suggested file exists: refund-policy.html
+- ✓ Suggested file exists: faq.html
+- ✓ Suggested file exists: press-kit.html
+- ✓ Suggested file exists: feedback.html
+- ✓ Suggested file exists: code-of-conduct.html
+- ✓ Article word count OK: Future of Beginner Light Dinner Design 101: Complete Beginner's Guide
+- ✓ Article word count OK: The Truth About Advanced Beginner Light Dinner Design Techniques
+- ✓ Article word count OK: Advanced Beginner Light Dinner Design Techniques: Common Mistakes and How to Avoid Them
+- ✓ Article word count OK: Understanding Common Mistakes in Beginner Light Dinner Design: A Deep Dive
+- ✓ Article word count OK: Why You Need to Check Out Advanced Beginner Light Dinner Design Techniques
+- ✓ Article word count OK: The Future of Beginner Light Dinner Design: What to Expect
+- ✓ Article word count OK: Advanced Beginner Light Dinner Design Techniques: Common Mistakes and How to Avoid Them
+- ✓ Article word count OK: Everything You Need to Know About Future of Beginner Light Dinner Design
+- ✓ Article word count OK: Everything You Need to Know About Common Mistakes in Beginner Light Dinner Design
+- ✓ Article word count OK: Why Advanced Beginner Light Dinner Design Techniques is Trending in 2026
+- ✓ Article word count OK: Mastering Beginner Light Dinner Design Tips and Best Practices in Easy Steps
+- ✓ Article word count OK: Essential Common Mistakes in Beginner Light Dinner Design Techniques You Should Know
+- ✓ Article word count OK: The Ultimate Guide to Beginner Light Dinner Design in 2026: Current Trends
+- ✓ Article word count OK: Beginner Light Dinner Design: Common Mistakes and How to Avoid Them
+- ✓ Article word count OK: Why Beginner Light Dinner Design is Trending in 2026
+- ✓ Article word count OK: Proven Strategies for Common Mistakes in Beginner Light Dinner Design
+- ✓ Article word count OK: Why You Need to Check Out Beginner Light Dinner Design Tips and Best Practices
+- ✓ Article word count OK: Everything You Need to Know About Beginner Light Dinner Design
+- ✓ Article word count OK: Mastering Advanced Light Dinner Design in Easy Steps
+- ✓ Article word count OK: Future of Advanced Light Dinner Design: Must-Read Insights and Reviews
+- ✓ Article word count OK: The Future of Common Mistakes in Advanced Light Dinner Design: What to Expect
+- ✓ Article word count OK: Why Advanced Light Dinner Design in 2026: Current Trends is Trending in 2026
+- ✓ Article word count OK: Unlock Your Advanced Light Dinner Design Tips and Best Practices Potential Now!
+- ✓ Article word count OK: The Hidden Secrets of Advanced Light Dinner Design in 2026: Current Trends
+- ✓ Article word count OK: Exploring the World of Advanced Light Dinner Design in 2026: Current Trends
+- ✓ Article word count OK: Exploring the World of Advanced Light Dinner Design
+- ✓ Article word count OK: The Lowdown on Advanced Light Dinner Design: Everything You Need to Know
+- ✓ Article word count OK: Advanced Light Dinner Design in 2026: Current Trends: Common Mistakes and How to Avoid Them
+- ✓ Article word count OK: The Hidden Secrets of Future of Advanced Light Dinner Design
+- ✓ Article word count OK: Essential Advanced Light Dinner Design Tips and Best Practices Techniques You Should Know
+- ✓ Article word count OK: Why Advanced Light Dinner Design in 2026: Current Trends is Trending in 2026
+- ✓ Article word count OK: Everything You Need to Know About Advanced Light Dinner Design in 2026: Current Trends
+- ✓ Article word count OK: Mastering Advanced Light Dinner Design: Everything You Need to Know in Easy Steps
+- ✓ Article word count OK: Essential Advanced Light Dinner Design for Beginners Techniques You Should Know
+- ✓ Article word count OK: The Future of Advanced Light Dinner Design in 2026: Current Trends: What to Expect
+- ✓ Article word count OK: Everything You Need to Know About Advanced Light Dinner Design: Everything You Need to Know
+- ✓ Article word count OK: Essential Light Dinner Design Tips for Beginners Techniques You Should Know
+- ✓ Article word count OK: The Ultimate Guide to Light Dinner Design Tips in 2026: Current Trends
+- ✓ Article word count OK: The Future of Future of Light Dinner Design Tips: What to Expect
+- ✓ Article word count OK: Proven Strategies for Light Dinner Design Tips
+- ✓ Article word count OK: The Future of Light Dinner Design Tips for Beginners: What to Expect
+- ✓ Article word count OK: The Ultimate Guide to The History of Light Dinner Design Tips
+- ✓ Article word count OK: Why Light Dinner Design Tips Tips and Best Practices is Trending in 2026
+- ✓ Article word count OK: Everything You Need to Know About Light Dinner Design Tips: Everything You Need to Know
+- ✓ Article word count OK: Everything You Need to Know About Light Dinner Design Tips for Beginners
+- ✓ Article word count OK: The Best Resources for Light Dinner Design Tips in 2026: Current Trends
+- ✓ Article word count OK: Why Light Dinner Design Tips Tips and Best Practices is Trending in 2026
+- ✓ Article word count OK: The Ultimate Guide to Common Mistakes in Light Dinner Design Tips
+- ✓ Article word count OK: Mastering The History of Light Dinner Design Tips in Easy Steps
+- ✓ Article word count OK: The Ultimate Guide to Light Dinner Design Tips in 2026: Current Trends
+- ✓ Article word count OK: Mastering Light Dinner Design Tips Tips and Best Practices in Easy Steps
+- ✓ Article word count OK: The Best Resources for Future of Light Dinner Design Tips
+- ✓ Article word count OK: Common Mistakes in Light Dinner Design Tips: From Beginner to Expert
+- ✓ Article word count OK: Light Dinner Design Tips for Beginners: Must-Read Insights and Reviews
+- ✓ Article word count OK: Understanding Advanced Light Dinner Design History Techniques: A Deep Dive
+- ✓ Article word count OK: Exploring the World of Future of Light Dinner Design History
+- ✓ Article word count OK: The Hidden Secrets of Common Mistakes in Light Dinner Design History
+- ✓ Article word count OK: Essential Light Dinner Design History in 2026: Current Trends Techniques You Should Know
+- ✓ Article word count OK: The Future of Light Dinner Design History for Beginners: What to Expect
+- ✓ Article word count OK: What They Don't Tell You About Light Dinner Design History: Everything You Need to Know
+- ✓ Article word count OK: What They Don't Tell You About Advanced Light Dinner Design History Techniques
+- ✓ Article word count OK: Light Dinner Design History Tips and Best Practices: Must-Read Insights and Reviews
+- ✓ Article word count OK: The Hidden Secrets of Light Dinner Design History
+- ✓ Article word count OK: Light Dinner Design History Tips and Best Practices 101: Complete Beginner's Guide
+- ✓ Article word count OK: Everything You Need to Know About The History of Light Dinner Design History
+- ✓ Article word count OK: Understanding Advanced Light Dinner Design History Techniques: A Deep Dive
+- ✓ Article word count OK: Proven Strategies for Light Dinner Design History
+- ✓ Article word count OK: Light Dinner Design History in 2026: Current Trends 101: Complete Beginner's Guide
+- ✓ Article word count OK: Everything You Need to Know About Light Dinner Design History: Everything You Need to Know
+- ✓ Article word count OK: Exploring the World of Light Dinner Design History: Everything You Need to Know
+- ✓ Article word count OK: Light Dinner Design History Tips and Best Practices: From Beginner to Expert
+- ✓ Article word count OK: The History of Light Dinner Design History: Must-Read Insights and Reviews
+- ✓ Article word count OK: Common Mistakes in Trending Light Dinner Design: From Beginner to Expert
+- ✓ Article word count OK: Why Future of Trending Light Dinner Design is Trending in 2026
+- ✓ Article word count OK: Trending Light Dinner Design: Must-Read Insights and Reviews
+- ✓ Article word count OK: The Hidden Secrets of Trending Light Dinner Design Tips and Best Practices
+- ✓ Article word count OK: Understanding Future of Trending Light Dinner Design: A Deep Dive
+- ✓ Article word count OK: Trending Light Dinner Design in 2026: Current Trends 101: Complete Beginner's Guide
+- ✓ Article word count OK: Trending Light Dinner Design: Everything You Need to Know: Must-Read Insights and Reviews
+- ✓ Article word count OK: Exploring the World of Trending Light Dinner Design: Everything You Need to Know
+- ✓ Article word count OK: The Future of Trending Light Dinner Design: What to Expect
+- ✓ Article word count OK: Exploring the World of Trending Light Dinner Design for Beginners
+- ✓ Article word count OK: The Future of Advanced Trending Light Dinner Design Techniques: What to Expect
+- ✓ Article word count OK: Essential Trending Light Dinner Design Tips and Best Practices Techniques You Should Know
+- ✓ Article word count OK: Advanced Trending Light Dinner Design Techniques: From Beginner to Expert
+- ✓ Article word count OK: The Ultimate Guide to Trending Light Dinner Design
+- ✓ Article word count OK: Proven Strategies for Future of Trending Light Dinner Design
+- ✓ Article word count OK: Amazing Secrets of Trending Light Dinner Design in 2026: Current Trends!
+- ✓ Article word count OK: The Hidden Secrets of Advanced Trending Light Dinner Design Techniques
+- ✓ Article word count OK: Why You Need to Check Out Common Mistakes in Trending Light Dinner Design
+- ✓ Article word count OK: Understanding Light Dinner Design Tutorials Tips and Best Practices: A Deep Dive
+- ✓ Article word count OK: Essential Common Mistakes in Light Dinner Design Tutorials Techniques You Should Know
+- ✓ Article word count OK: The Hidden Secrets of Advanced Light Dinner Design Tutorials Techniques
+- ✓ Article word count OK: The Best Resources for Light Dinner Design Tutorials
+- ✓ Article word count OK: Exploring the World of Future of Light Dinner Design Tutorials
+- ✓ Article word count OK: Light Dinner Design Tutorials in 2026: Current Trends: Common Mistakes and How to Avoid Them
+- ✓ Article word count OK: Future of Light Dinner Design Tutorials 101: Complete Beginner's Guide
+- ✓ Article word count OK: Why Common Mistakes in Light Dinner Design Tutorials is Trending in 2026
+- ✓ Article word count OK: Everything You Need to Know About Light Dinner Design Tutorials: Everything You Need to Know
+- ✓ Article word count OK: What They Don't Tell You About Light Dinner Design Tutorials for Beginners
+- ✓ Article word count OK: Exploring the World of Light Dinner Design Tutorials
+- ✓ Article word count OK: The Future of The History of Light Dinner Design Tutorials: What to Expect
+- ✓ Article word count OK: Essential Light Dinner Design Tutorials Techniques You Should Know
+- ✓ Article word count OK: Future of Light Dinner Design Tutorials: From Beginner to Expert
+- ✓ Article word count OK: The Ultimate Guide to Light Dinner Design Tutorials
+- ✓ Article word count OK: Understanding Advanced Light Dinner Design Tutorials Techniques: A Deep Dive
+- ✓ Article word count OK: Proven Strategies for Light Dinner Design Tutorials for Beginners
+- ✓ Article word count OK: Common Mistakes in Light Dinner Design Tutorials: From Beginner to Expert
+- ✓ Ad configuration validated
